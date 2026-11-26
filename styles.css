@@ -247,7 +247,7 @@ svg .svg-elem-1{stroke-dashoffset:168405.640625px;stroke-dasharray:168405.640625
 .timeline-column > h3 { margin: 0 0 1.25rem; font-size: 1.2rem; }
 .timeline-item { position: relative; margin-left: 0.45rem; padding: 0 0 2.2rem 1.7rem; border-left: 1px solid transparent; }
 .timeline-item::after { position: absolute; top: 0; bottom: 0; left: -1px; width: 1px; background: var(--line); content: ""; transform-origin: top; }
-.timeline-item::before { position: absolute; top: 0.2rem; left: -0.38rem; width: 0.7rem; height: 0.7rem; background: var(--accent); content: ""; }
+.timeline-item::before { position: absolute; top: 0.2rem; left: -0.38rem; width: 0.7rem; height: 0.7rem; background: var(--accent); content: ""; z-index: 1; }
 .timeline-item h4 { margin: 0.35rem 0 0; font-size: 1.18rem; }
 .timeline-item p:not(.timeline-date), .timeline-item small { color: var(--ink-soft); }
 .timeline-item p:not(.timeline-date) { margin: 0.25rem 0 0; }
